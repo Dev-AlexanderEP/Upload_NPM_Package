@@ -1,0 +1,13 @@
+{
+  "name": "practica03",
+  "version": "1.0.0",
+  "description": "practica 03 for datetime",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["date", "time", "datetime", "node.js"],
+  "author": "Alexander Willian Estrada Perez <dev.alexander.estrada@gmail.com>",
+  "license": "MIT",
+  "type": "commonjs"
+}
